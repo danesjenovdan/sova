@@ -8,4 +8,4 @@ resources:
 images:
   - name: sova
     newName: rg.fr-par.scw.cloud/djnd/sova
-    newTag: '4a434b35fa1b21d98730f1988f9fed9a2bc37081'
+    newTag: '018605b68a9e6e64e28ef90535c835f50a6913a9'
