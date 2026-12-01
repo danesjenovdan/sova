@@ -366,8 +366,6 @@ function addNewsletterListeners() {
   const form = document.querySelector(".content-footer .newsletter-form");
   if (form) {
     const emailEl = form.querySelector("#newsletter-email");
-    const checkbox = form.querySelector("#newsletter-checkbox");
-    const submit = form.querySelector("button[type=submit]");
 
     form.addEventListener("submit", (event) => {
       event.preventDefault();

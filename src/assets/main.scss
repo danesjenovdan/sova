@@ -590,6 +590,22 @@ button.matrix-btn {
         }
       }
 
+      .newsletter-disclaimer {
+        font-size: 0.75rem;
+        line-height: 1.2;
+        color: var(--color-text);
+
+        a {
+          font-weight: 500;
+          color: inherit;
+          text-decoration: underline;
+
+          &:hover {
+            text-decoration: none;
+          }
+        }
+      }
+
       label {
         display: flex;
         flex-direction: column;
